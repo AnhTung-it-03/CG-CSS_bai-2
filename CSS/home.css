@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 16px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f4f4f4;
+  border-bottom: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+.header:hover {
+  background-color: #e0e0e0;
+}
+
+.logo {
+  width: 150px;
+  height: 80px;
+  background-color: #c82ada;
+  text-align: center;
+  line-height: 80px;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+.banner {
+  flex-grow: 1;
+  height: 80px;
+  background-color: #bc72cb;
+  text-align: center;
+  line-height: 80px;
+  transition: background-color 0.3s ease;
+}
+
+.banner:hover {
+  background-color: #a85aab;
+}
+
+.bar {
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+  width: 100%;
+  background-color: #cbabeb;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.bar:hover {
+  background-color: #b38cd6;
+}
+
+.order {
+  display: flex;
+  justify-content: flex-end;
+  flex-grow: 1;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  background-color: #a259d9;
+  color: white;
+  padding: 20px 0;
+  height: 635px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 213px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.sidebar:hover {
+  transform: translateX(-10px);
+  background-color: #8f3cc4;
+}
+
+.bar ul {
+  display: flex;
+  list-style: none;
+}
+
+.bar ul li {
+  padding: 15px 20px;
+  position: relative;
+}
+
+.bar ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.bar ul li a:hover {
+  color: #ffd700;
+}
+
+.bar ul li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 10px;
+  left: 20px;
+  background-color: #ffd700;
+  transition: width 0.3s ease;
+}
+
+.bar ul li a:hover::after {
+  width: calc(100% - 40px);
+}
+
+.btn {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268;
+  transform: scale(1.05);
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+  opacity: 0.9;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.bar ul li {
+  padding: 15px 20px;
+}
+
+.bar ul li a {
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.bar ul li a:hover {
+  background-color: rgba(255, 215, 0, 0.2);
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+  margin-left: 220px;
+}
+
+.list-product {
+  height: calc(100vh - 141px);
+  background-color: #e0e0e0;
+  text-align: center;
+  line-height: calc(100vh - 141px);
+  transition: background-color 0.3s ease;
+}
+
+.list-product:hover {
+  background-color: #d0d0d0;
+}
+
+.main-content .buttons {
+  margin-top: 20px;
+}
+
+.main-content .buttons .btn {
+  margin-right: 10px;
+}
